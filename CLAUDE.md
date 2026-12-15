@@ -20,3 +20,8 @@ University course (BUSI 448) on investments/portfolio management. Repository con
 - Notebook naming: numbered by topic (e.g., `25b_momentum_etf_perfeval.ipynb`)
 - Date ranges commonly start from 2000-01-01
 - Monthly returns computed from month-end closing prices via `resample("ME").last().pct_change()`
+
+## Reorg planning (Spring 2027)
+Planning notes for the course reorganization live in the private sibling repo
+`busi448_assignments/reorg_notes/` (start with `06_handoff.md`). They are kept
+out of this public repo on purpose.
