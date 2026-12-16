@@ -10,7 +10,7 @@ private sibling repo `busi448_assignments`.
 ## Structure
 - `class_notebooks/` — Jupyter notebooks covering topics from Python basics through portfolio theory, factor models, fixed income, performance evaluation, and taxes (also opened via Colab badges on the public course page)
 - `excel/` — Excel-based examples
-- `ai_assistant/` — Student toolkit: common Python functions, cached data, and LLM-agnostic assistant instructions (in development)
+- `toolkit/` — Student toolkit: a `busi448` Python package of course functions, cached data, per-session driver scripts, and LLM-agnostic assistant instructions (in development)
 
 ## Tech Stack
 - Python with Jupyter notebooks
