@@ -3,7 +3,7 @@
 ## Overview
 University course (BUSI 448) on investments/portfolio management. This public
 repository contains the student-facing materials: class notebooks
-(Jupyter/Python), Excel examples, and the AI assistant toolkit. Slides,
+(Jupyter/Python), Excel examples, and the course AI assistant files. Slides,
 course notes, exams, problem sets, syllabus, and planning notes live in the
 private sibling repo `busi448_private`.
 
