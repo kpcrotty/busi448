@@ -10,7 +10,7 @@ private sibling repo `busi448_private`.
 ## Structure
 - `class_notebooks/` — Jupyter notebooks covering topics from Python basics through portfolio theory, factor models, fixed income, performance evaluation, and taxes (also opened via Colab badges on the public course page)
 - `excel/` — Excel-based examples
-- `assistant/` — Course AI assistant: standing instructions, course map, where-we-are file, and (to come) per-session data packs and notebooks that students upload into Gemini, Claude or ChatGPT (in development)
+- `assistant/` — Course AI assistant: standing instructions, course map, and where-we-are file that students load into Gemini, Claude or ChatGPT as a skill or project (in development). Text only: no data, notebooks or code. Per-session data packs and notebooks will live in their own top-level folder.
 
 ## Tech Stack
 - Python with Jupyter notebooks

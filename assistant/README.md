@@ -17,11 +17,10 @@ against the slides.
 | `INSTRUCTIONS.md` | the assistant's standing instructions (paste into the skill or project) |
 | `course_map.md` | what each session covers, in the course's own terms |
 | `where_we_are.md` | which sessions the class has reached |
-| `data/` | small example data |
-| `colab_start.ipynb` | optional: open the course notebooks in Google Colab and run them yourself |
 
-Per-session data packs and notebooks will be added under `packs/` as the
-course is built.
+The data and notebooks for each session and problem set live in their own
+folder in this repository, not here; download the ones you need and
+upload them in the chat.
 
 ## Setting up in Gemini (Rice account)
 
@@ -41,5 +40,5 @@ Download the set's pack (data plus notebook), start a new chat with the
 skill, upload the pack's files, and ask the assistant to run the
 analysis. Ask for what you want in one or two complete requests rather
 than many small ones; free accounts limit the number of prompts in a
-five-hour window. If you hit the limit, use `colab_start.ipynb` to run
-the notebook yourself in Colab.
+five-hour window. If you hit the limit, the notebooks also run on their
+own in Google Colab.
