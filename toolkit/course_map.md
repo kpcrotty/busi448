@@ -219,6 +219,15 @@ backtest of constraints on industry portfolios.
   out of sample.
 - Constraints help out of sample because they stop the optimizer from
   acting on estimation error.
+- The four strategies are all GMV-style rules on the CAL with the same
+  target E[r] (the cross-sectional average of historical means):
+  Est-All = tangency on sample inputs; Est-SD-Corr = GMV on the sample
+  covariance matrix; Est-SD = GMV on a diagonal covariance matrix (zero
+  correlations), so weights are proportional to 1/sigma_i^2 (inverse
+  variance, not inverse volatility); Est-None = 1/N. The deck's "risk
+  parity" label for the equal-E[r], zero-rho case refers to this
+  inverse-variance rule; the course does not implement equal-risk-
+  contribution risk parity.
 
 **Mentioned by name only.** Black-Litterman (back out E[r] from market
 weights via CAPM, then add views), Treynor-Black (combine an index with
