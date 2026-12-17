@@ -49,6 +49,7 @@ already seen.
 | 25 | Apr 15 | Performance evaluation II |
 | 26 | Apr 20 | Alternative assets |
 | 27 | Apr 22 | Review |
+| — | Apr 28 – May 4 | Final exam period (exact date set by the registrar) |
 
 ---
 
