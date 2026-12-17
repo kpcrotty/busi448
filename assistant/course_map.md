@@ -12,6 +12,44 @@ sample covariance; annualize means and covariances by 12, standard
 deviations by sqrt(12); portfolio outputs are weights, E[r], sigma,
 Sharpe ratio.
 
+## Schedule (Spring 2027, Tuesdays and Thursdays)
+
+The class has covered every session dated before today. Use this to say
+which session a topic belongs to and to prefer methods the class has
+already seen.
+
+| Session | Date | Topic |
+|---|---|---|
+| 1 | Jan 12 | Course introduction; saving for retirement |
+| 2 | Jan 14 | Real and nominal cash flows; simulating outcomes |
+| 3 | Jan 19 | Returns |
+| 4 | Jan 21 | Portfolio risk and diversification; frontier; GMV |
+| 5 | Jan 26 | Optimal portfolios: CAL, tangency, preferences |
+| 6 | Jan 28 | Frictions and constraints in the optimizer |
+| 7 | Feb 2 | Simulation and rebalancing |
+| 8 | Feb 4 | Input sensitivity: the error-maximization problem |
+| 9 | Feb 9 | Estimation strategies and benchmark models |
+| — | Feb 11 | Spring recess (no class) |
+| 10 | Feb 16 | Equity markets: the empirical record |
+| 11 | Feb 18 | CAPM and market efficiency |
+| 12 | Feb 23 | Anomalies and factor models |
+| 13 | Feb 25 | Midterm (in class; covers sessions 1–11) |
+| 14 | Mar 2 | Treasury markets and the term structure |
+| 15 | Mar 4 | Arbitrage, replication, spot rates |
+| 16 | Mar 9 | Duration and convexity |
+| 17 | Mar 11 | Credit risk |
+| — | Mar 13–21 | Spring break |
+| 18 | Mar 23 | Leverage, margin, repo |
+| 19 | Mar 25 | Short-selling and limits to arbitrage |
+| 20 | Mar 30 | Trading, market structure, adverse selection |
+| 21 | Apr 1 | Behavioral biases |
+| 22 | Apr 6 | Taxes I |
+| 23 | Apr 8 | Taxes II |
+| 24 | Apr 13 | Performance evaluation I |
+| 25 | Apr 15 | Performance evaluation II |
+| 26 | Apr 20 | Alternative assets |
+| 27 | Apr 22 | Review |
+
 ---
 
 ## Session 1 — Course introduction; saving for retirement

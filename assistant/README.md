@@ -15,8 +15,7 @@ against the slides.
 | File | What it is |
 |---|---|
 | `INSTRUCTIONS.md` | the assistant's standing instructions (paste into the skill or project) |
-| `course_map.md` | what each session covers, in the course's own terms |
-| `where_we_are.md` | which sessions the class has reached |
+| `course_map.md` | what each session covers, in the course's own terms, and the term schedule |
 
 The data and notebooks for each session and problem set live in their own
 folder in this repository, not here; download the ones you need and
@@ -26,13 +25,13 @@ upload them in the chat.
 
 1. In Gemini, open Skills and add a new skill named `busi448-assistant`.
 2. Paste the contents of `INSTRUCTIONS.md` into the instructions field.
-3. Attach `course_map.md` and `where_we_are.md` as files. Do not attach
-   data or notebooks to the skill; those go in each chat.
+3. Attach `course_map.md` as a file. Do not attach data or notebooks to
+   the skill; those go in each chat.
 4. Start a chat with `@busi448-assistant`, upload the session's files,
    and ask your question.
 
 Claude and ChatGPT: create a Project, paste `INSTRUCTIONS.md` as its
-instructions, and attach the same two files.
+instructions, and attach `course_map.md`.
 
 ## Working a problem set
 
