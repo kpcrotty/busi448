@@ -5,7 +5,7 @@ University course (BUSI 448) on investments/portfolio management. This public
 repository contains the student-facing materials: class notebooks
 (Jupyter/Python), Excel examples, and the AI assistant toolkit. Slides,
 course notes, exams, problem sets, syllabus, and planning notes live in the
-private sibling repo `busi448_assignments`.
+private sibling repo `busi448_private`.
 
 ## Structure
 - `class_notebooks/` — Jupyter notebooks covering topics from Python basics through portfolio theory, factor models, fixed income, performance evaluation, and taxes (also opened via Colab badges on the public course page)
@@ -25,5 +25,5 @@ private sibling repo `busi448_assignments`.
 
 ## Reorg planning (Spring 2027)
 Planning notes for the course reorganization live in the private sibling repo
-`busi448_assignments/reorg_notes/` (start with `06_handoff.md`). They are kept
+`busi448_private/reorg_notes/` (start with `06_handoff.md`). They are kept
 out of this public repo on purpose.

@@ -8,7 +8,7 @@ as the course material is reworked.
 
 ## Quick start (no installation)
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kpcrotty/busi448/blob/main/toolkit/colab_start.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kpcrotty/busi448_public/blob/main/toolkit/colab_start.ipynb)
 
 Open the launcher notebook above with your Rice Google account, run the cells, then use the Gemini panel in Colab to ask it to run session scripts and explain the output. If you use Claude or ChatGPT, upload the toolkit files to a Project and ask it to run the scripts there.
 
