@@ -24,8 +24,12 @@ upload them in the chat.
 
 ## Setting up in Gemini
 
-A free Google account is enough; a Rice account works too. Use the web
-app at gemini.google.com for setup.
+Sign in to Gemini with your **Rice Google account**. It has access to
+better models than a free personal account, and the assistant is noticeably
+sharper on them. A free personal account also works, with weaker models and
+smaller file-size limits; keep one as a fallback if you hit a usage limit on
+the Rice account during a busy week. Use the web app at gemini.google.com
+for setup.
 
 1. Download `busi448-assistant.zip` from this folder (click the file,
    then the download button). Do not unzip it.
