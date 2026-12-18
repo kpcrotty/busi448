@@ -14,7 +14,7 @@ against the slides.
 
 | File | What it is |
 |---|---|
-| `busi448-assistant.zip` | the assistant, packaged for Gemini: import this |
+| `busi448-assistant.zip` | the assistant, packaged as a skill: import this into Gemini, Claude or ChatGPT |
 | `INSTRUCTIONS.md` | the assistant's standing instructions (the text inside the package) |
 | `course_map.md` | what each session covers, in the course's own terms, and the term schedule |
 
@@ -45,9 +45,27 @@ for setup.
 Do not attach data or notebooks to the skill itself; those go in each
 chat.
 
-Claude and ChatGPT: create a Project, paste `INSTRUCTIONS.md` as its
-instructions, and attach `course_map.md`. (Not yet tested as carefully
-as Gemini.)
+## Setting up in Claude or ChatGPT
+
+The same zip works in both. Each was tested on the course's problem-set
+and class-data examples and gave the same results as Gemini.
+
+- **Claude** (claude.ai, your Rice account or a personal one): in the
+  sidebar choose **Plugins**, then **Add**, then **Upload plugin**, and
+  pick the zip. If your sidebar shows **Customize** instead, use
+  Customize, **Skills**, **+**, **Create skill**, **Upload a skill**.
+  Make sure code execution is turned on under **Settings**,
+  **Capabilities**. Start a chat with `/busi448-assistant`.
+- **ChatGPT** (Plus or above): in the sidebar choose **Plugins**, then
+  the **Skills** tab, then **Add**, then **Upload from your computer**,
+  and pick the zip. Wait a minute for the upload to be scanned, then
+  start a chat with `/busi448-assistant`.
+
+Both also pick the assistant up on their own when you ask a course
+question in a fresh chat. In any of the three, ask to see the code if
+you want it. One known difference: Claude under the Rice account cannot
+install the statsmodels package, so its regression tables are rebuilt
+from the same numbers rather than printed by statsmodels.
 
 ## Working a problem set
 
