@@ -14,24 +14,36 @@ against the slides.
 
 | File | What it is |
 |---|---|
-| `INSTRUCTIONS.md` | the assistant's standing instructions (paste into the skill or project) |
+| `busi448-assistant.zip` | the assistant, packaged for Gemini: import this |
+| `INSTRUCTIONS.md` | the assistant's standing instructions (the text inside the package) |
 | `course_map.md` | what each session covers, in the course's own terms, and the term schedule |
 
 The data and notebooks for each session and problem set live in their own
 folder in this repository, not here; download the ones you need and
 upload them in the chat.
 
-## Setting up in Gemini (Rice account)
+## Setting up in Gemini
 
-1. In Gemini, open Skills and add a new skill named `busi448-assistant`.
-2. Paste the contents of `INSTRUCTIONS.md` into the instructions field.
-3. Attach `course_map.md` as a file. Do not attach data or notebooks to
-   the skill; those go in each chat.
-4. Start a chat with `@busi448-assistant`, upload the session's files,
-   and ask your question.
+A free Google account is enough; a Rice account works too. Use the web
+app at gemini.google.com for setup.
+
+1. Download `busi448-assistant.zip` from this folder (click the file,
+   then the download button). Do not unzip it.
+2. In Gemini, click **Customize** in the sidebar (under **More** if you
+   do not see it), then **Skills**, then **Create**, then **Upload**.
+   Pick the zip file, then click **Create**.
+3. Start a new chat, type `@busi448-assistant`, upload the session's
+   data and notebook, and ask your question.
+4. When the course announces an update to the assistant, download the
+   new zip and use **Replace skill** on the existing one (hover the skill
+   on the Skills page, then **More**).
+
+Do not attach data or notebooks to the skill itself; those go in each
+chat.
 
 Claude and ChatGPT: create a Project, paste `INSTRUCTIONS.md` as its
-instructions, and attach `course_map.md`.
+instructions, and attach `course_map.md`. (Not yet tested as carefully
+as Gemini.)
 
 ## Working a problem set
 
